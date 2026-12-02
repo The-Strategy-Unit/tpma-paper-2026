@@ -1,2 +1,3 @@
-# template-repository
-A template for repositories with standard Strategy Unit files
+# TPMA paper
+
+Analysis to support an academic paper on TPMAs
